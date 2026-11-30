@@ -1,9 +1,9 @@
 {
   "artifact": "examples",
-  "version": "2026.11.30+cc42e3a",
-  "public_tag": "2026.11.30+cc42e3a",
-  "private_source_sha": "cc42e3a81dc6875d93dc1fe6fa34ecc149c5043e",
-  "private_release_tag": "public-release/20261130.1-cc42e3a",
+  "version": "2026.11.30+887a7e0",
+  "public_tag": "2026.11.30+887a7e0",
+  "private_source_sha": "887a7e0547b2854b6552da8ed0c43ce6fb9ffa0e",
+  "private_release_tag": "public-release/20261130.2-887a7e0",
   "publish_registry": false,
-  "generated_at": "2026-11-30T02:36:38.799Z"
+  "generated_at": "2026-11-30T21:30:32.934Z"
 }
