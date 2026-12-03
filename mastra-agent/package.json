@@ -1,0 +1,21 @@
+{
+  "name": "mastra-agent",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Chronary example — Mastra agent that books a meeting using the Chronary toolkit /mastra adapter",
+  "type": "module",
+  "scripts": {
+    "start": "tsx --env-file=.env src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@chronary/sdk": "^0.14.1",
+    "@chronary/toolkit": "^1.8.3",
+    "@mastra/core": "^1.87.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

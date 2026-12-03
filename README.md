@@ -8,7 +8,7 @@ If you've never used Chronary before, follow this order:
 
 1. **[`quickstart-node`](./quickstart-node)** or **[`quickstart-python`](./quickstart-python)** — agent + calendar + event in 60 seconds, no LLM required.
 2. **[`team-scheduling-bot`](./team-scheduling-bot)** — the hero demo. Cross-agent availability, multi-agent proposals, iCal subscription, outbound feeds — the four things no other calendar API offers, exercised in one ~150-line script.
-3. Pick the one that matches your stack: `mcp-claude-desktop` (Claude / Cursor users), `vercel-ai-sdk-chat`, or `openai-agent-scheduler`.
+3. Pick the one that matches your stack: `mcp-claude-desktop` (Claude / Cursor users), `vercel-ai-sdk-chat`, `openai-agent-scheduler`, `langgraph-scheduler`, `mastra-agent`, `claude-agent-sdk-scheduler`, or `crewai-scheduler`.
 
 ## All examples
 
@@ -26,6 +26,10 @@ If you've never used Chronary before, follow this order:
 | [`mcp-claude-desktop`](./mcp-claude-desktop) | Config files · `@chronary/mcp` over stdio | Drop-in MCP configs for Claude Desktop, Cursor, Claude Code. Zero code. |
 | [`vercel-ai-sdk-chat`](./vercel-ai-sdk-chat) | TypeScript · Vercel AI SDK | Terminal chat using the toolkit's `/ai-sdk` adapter and `generateText({ tools })`. |
 | [`openai-agent-scheduler`](./openai-agent-scheduler) | TypeScript · OpenAI SDK | One-shot agent loop using the toolkit's `/openai` adapter. |
+| [`langgraph-scheduler`](./langgraph-scheduler) | TypeScript · LangGraph / LangChain | Two-node LangGraph agent using the toolkit's `/langchain` adapter: check availability, book, list tomorrow. |
+| [`mastra-agent`](./mastra-agent) | TypeScript · Mastra | Mastra `Agent` using the toolkit's `/mastra` adapter. Same scenario. |
+| [`claude-agent-sdk-scheduler`](./claude-agent-sdk-scheduler) | TypeScript · Claude Agent SDK · `@chronary/mcp` over stdio | `query()` with one `mcpServers` entry gives Claude a calendar. Same scenario. |
+| [`crewai-scheduler`](./crewai-scheduler) | Python · CrewAI | One-agent crew whose `@tool` functions wrap the `chronary` Python SDK. Same scenario. |
 
 ### Why Chronary — exercise the differentiators
 

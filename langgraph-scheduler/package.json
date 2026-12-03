@@ -1,0 +1,23 @@
+{
+  "name": "langgraph-scheduler",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Chronary example — LangGraph ReAct agent that books a meeting using the Chronary toolkit /langchain adapter",
+  "type": "module",
+  "scripts": {
+    "start": "tsx --env-file=.env src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@chronary/sdk": "^0.14.1",
+    "@chronary/toolkit": "^1.8.3",
+    "@langchain/core": "^1.5.1",
+    "@langchain/langgraph": "^1.7.6",
+    "@langchain/openai": "^1.8.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
